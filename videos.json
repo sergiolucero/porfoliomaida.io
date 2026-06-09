@@ -2,15 +2,15 @@
   {
     "title": "Chasing Light - Short Film",
     "category": "Cinematography",
-    "description": "A visual exploration of the Atacama Desert.",
-    "embedUrl": "https://player.vimeo.com/video/123456789",
+    "description": "La generación de mi papi.",
+    "embedUrl": "https://vimeo.com/3271417",
     "thumbnail": "https://images.unsplash.com/photo-example..."
   },
   {
     "title": "Nike - Run Free Campaign",
     "category": "Commercial",
-    "description": "Director's cut for the 2025 regional campaign.",
-    "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "description": "Dirigiendo la puesta en escena de Seis Esposas.",
+    "embedUrl": "https://www.youtube.com/watch?v=egqqtAo8WSI",
     "thumbnail": "https://images.unsplash.com/photo-example2..."
   }
 ]
