@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmmaker Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-50 font-sans">
+
+    <header class="max-w-6xl mx-auto px-6 py-12 flex justify-between items-center">
+        <h1 class="text-2xl font-bold tracking-widest uppercase">Her Name</h1>
+        <nav class="space-x-6 text-zinc-400">
+            <a href="#" class="hover:text-white transition">Work</a>
+            <a href="#" class="hover:text-white transition">About</a>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-24">
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            </div>
+    </main>
+
+    <script>
+        async function loadPortfolio() {
+            try {
+                const response = await fetch('./videos.json');
+                const projects = await response.json();
+                const grid = document.getElementById('portfolio-grid');
+
+                grid.innerHTML = projects.map(project => `
+                    <div class="group space-y-3">
+                        <div class="relative aspect-video w-full overflow-hidden bg-zinc-900 rounded-lg shadow-lg">
+                            <iframe src="${project.embedUrl}" 
+                                    class="absolute inset-0 w-full h-full" 
+                                    allow="autoplay; fullscreen; picture-in-picture" 
+                                    allowfullscreen 
+                                    frameborder="0">
+                            </iframe>
+                        </div>
+                        <div class="flex justify-between items-start pt-2">
+                            <div>
+                                <h3 class="text-lg font-semibold group-hover:text-amber-400 transition">${project.title}</h3>
+                                <p class="text-sm text-zinc-400">${project.description}</p>
+                            </div>
+                            <span class="text-xs uppercase tracking-wider bg-zinc-800 text-zinc-300 px-2 py-1 rounded">${project.category}</span>
+                        </div>
+                    </div>
+                `).join('');
+            } catch (error) {
+                console.error("Error loading portfolio data:", error);
+            }
+        }
+        window.addEventListener('DOMContentLoaded', loadPortfolio);
+    </script>
+</body>
+</html>

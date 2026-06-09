@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Chasing Light - Short Film",
+    "category": "Cinematography",
+    "description": "A visual exploration of the Atacama Desert.",
+    "embedUrl": "https://player.vimeo.com/video/123456789",
+    "thumbnail": "https://images.unsplash.com/photo-example..."
+  },
+  {
+    "title": "Nike - Run Free Campaign",
+    "category": "Commercial",
+    "description": "Director's cut for the 2025 regional campaign.",
+    "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "thumbnail": "https://images.unsplash.com/photo-example2..."
+  }
+]
